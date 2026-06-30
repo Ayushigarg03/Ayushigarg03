@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" height="100%">
+  <defs>
+    <!-- Define linear gradient for background -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" /> <!-- Blue -->
+      <stop offset="100%" stop-color="#06b6d4" /> <!-- Cyan -->
+    </linearGradient>
+
+    <!-- Define wave gradients with opacity -->
+    <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="wave-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      font-weight: 800;
+      font-size: 48px;
+      fill: #ffffff;
+      text-anchor: middle;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      fill: #e0f2fe;
+      text-anchor: middle;
+      letter-spacing: 0.5px;
+    }
+  </style>
+
+  <!-- Background Rect -->
+  <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+
+  <!-- Wave 1 (Back wave) -->
+  <path d="M 0 140 Q 200 110 400 150 T 800 130 L 800 200 L 0 200 Z" fill="url(#wave-grad-1)" />
+
+  <!-- Wave 2 (Front wave) -->
+  <path d="M 0 160 Q 250 185 500 155 T 800 170 L 800 200 L 0 200 Z" fill="url(#wave-grad-2)" />
+
+  <!-- Text Content -->
+  <!-- Adjust Y positions to center text vertically -->
+  <text x="400" y="95" class="title">Ayushi Garg</text>
+  <text x="400" y="135" class="subtitle">Frontend Developer | Data Analyst</text>
+</svg>
