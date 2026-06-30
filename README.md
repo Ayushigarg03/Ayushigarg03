@@ -19,11 +19,13 @@
     <img src="https://img.shields.io/badge/GITHUB-AYUSHIGARG03-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <!-- Email Badge -->
-  <a href="mailto:bittugarg2345@gmail.com" target="_blank">
+  <a href="mailto:bittugarg2345@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-BITTUGARG2345%40GMAIL.COM-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <!-- Location Badge -->
-  <img src="https://img.shields.io/badge/%F0%9F%93%8D-KARAULI,%20RAJASTHAN-009688?style=for-the-badge" alt="Location" />
+  <a href="https://www.google.com/maps/place/Karauli,+Rajasthan" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%93%8D-KARAULI,%20RAJASTHAN-009688?style=for-the-badge" alt="Location" />
+  </a>
 </p>
 
 ---
